@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="security-preflight-kit - Pre-Push, IDPI, Host & Shell Security Gates">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07152B"/>
+      <stop offset="0.55" stop-color="#0B1F3A"/>
+      <stop offset="1" stop-color="#0E3B5C"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#1BA0D7" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect width="800" height="420" rx="14" fill="url(#bg)"/>
+  <rect width="800" height="420" rx="14" fill="url(#dots)"/>
+
+  <text x="36" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">security-preflight-kit</text>
+  <text x="36" y="80" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#9FD8F2">Zero-dependency DevSecOps &amp; AI security gates before push / scan / run</text>
+
+  <rect x="36" y="104" width="728" height="206" rx="10" fill="#061020" stroke="#1BA0D7" stroke-opacity="0.45" stroke-width="1.5"/>
+  <circle cx="58" cy="124" r="5" fill="#E05D44"/>
+  <circle cx="76" cy="124" r="5" fill="#DFB317"/>
+  <circle cx="94" cy="124" r="5" fill="#3FB950"/>
+  <text x="116" y="128" font-family="Consolas, Menlo, Monaco, monospace" font-size="12" fill="#5FB8DE">pre-push-gate.ps1  ·  sentinel  ·  win-net-audit.ps1  ·  safety-guard</text>
+  <line x1="36" y1="142" x2="764" y2="142" stroke="#1BA0D7" stroke-opacity="0.25"/>
+
+  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="13.5">
+    <text x="54" y="170" fill="#9FD8F2">PS&gt; .\scripts\pre-push-gate.ps1 -RepoPath ..\network-security-labs -Push</text>
+    <text x="54" y="196" fill="#4ADE80">  [PASS] 1/5 Sensitive files (.env / .pem / .key / .pcap) clean</text>
+    <text x="54" y="220" fill="#4ADE80">  [PASS] 2/5 Skill &amp; Repo Sentinel: CRITICAL=0 HIGH=0 MEDIUM=0</text>
+    <text x="54" y="244" fill="#4ADE80">  [PASS] 3/5 Unit tests + Gitleaks secret check green</text>
+    <text x="54" y="276" fill="#5FB8DE">  [SHIP] All security gates passed -&gt; pushing verified commit to GitHub</text>
+  </g>
+
+  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="13" font-weight="700">
+    <rect x="36" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
+    <text x="52" y="354" fill="#FFFFFF">sentinel</text>
+    <text x="52" y="372" font-size="11" font-weight="400" fill="#9FD8F2">IDPI &amp; secret scan</text>
+
+    <rect x="222" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
+    <text x="238" y="354" fill="#FFFFFF">pre-push-gate</text>
+    <text x="238" y="372" font-size="11" font-weight="400" fill="#9FD8F2">Safe GitHub sync</text>
+
+    <rect x="408" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
+    <text x="424" y="354" fill="#FFFFFF">win-net-audit</text>
+    <text x="424" y="372" font-size="11" font-weight="400" fill="#9FD8F2">Host &amp; FW posture</text>
+
+    <rect x="594" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
+    <text x="610" y="354" fill="#FFFFFF">safety-guard</text>
+    <text x="610" y="372" font-size="11" font-weight="400" fill="#9FD8F2">AI shell firewall</text>
+  </g>
+</svg>
