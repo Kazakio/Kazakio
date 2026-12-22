@@ -1,49 +1,57 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Kazaki - Network Engineering and Cybersecurity" width="100%" />
+  <img src="assets/banner.svg" alt="Kacem Zaki (Kazaki) - IT Networks, Systems and SOC Cybersecurity" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=3500&pause=900&color=1BA0D7&center=true&vCenter=true&width=640&lines=CCNA+candidate+%7C+Network+%26+Security+Automation;Routing+%7C+Switching+%7C+Cisco+Hardening+%7C+Pre-Flight+Audits;Blue+team+%2B+red+team+fundamentals" alt="Typing SVG" />
+  <a href="https://kazakio.github.io"><img src="https://img.shields.io/badge/Live%20Portfolio-kazakio.github.io-1BA0D7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Live Interactive Portfolio" /></a>
+  <a href="https://kazakio.github.io/CV-Kacem-Zaki-EN-ATS.pdf"><img src="https://img.shields.io/badge/Resume%20(ATS%20PDF)-Download-0E7C86?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download ATS Resume PDF" /></a>
+  <a href="https://www.linkedin.com/in/kacem-zaki/"><img src="https://img.shields.io/badge/LinkedIn-Kacem%20Zaki-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:kacemzaaki@gmail.com"><img src="https://img.shields.io/badge/Email-kacemzaaki%40gmail.com-24292F?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/kacem-zaki/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Kazakio/network-security-labs"><img src="https://img.shields.io/badge/Labs-network--security--labs-24292F?style=flat-square&logo=github&logoColor=white" alt="network-security-labs" /></a>
-  <a href="https://github.com/Kazakio/security-preflight-kit"><img src="https://img.shields.io/badge/Tools-security--preflight--kit-0E7C86?style=flat-square&logo=github&logoColor=white" alt="security-preflight-kit" /></a>
-  <img src="https://img.shields.io/badge/CCNA-in%20progress-1BA0D7?style=flat-square&logo=cisco&logoColor=white" alt="CCNA in progress" />
+  <a href="https://github.com/Kazakio/network-security-labs/actions/workflows/security-gate.yml"><img src="https://github.com/Kazakio/network-security-labs/actions/workflows/security-gate.yml/badge.svg" alt="network-security-labs CI" /></a>
+  <a href="https://github.com/Kazakio/security-preflight-kit/actions/workflows/security-ci.yml"><img src="https://github.com/Kazakio/security-preflight-kit/actions/workflows/security-ci.yml/badge.svg" alt="security-preflight-kit CI" /></a>
+  <img src="https://img.shields.io/badge/Languages-EN%20%7C%20FR%20%7C%20AR%20%7C%20AMZ-0B1F3A?style=flat-square" alt="Languages" />
+  <img src="https://img.shields.io/badge/Location-Casablanca%2C%20Morocco-0E3B5C?style=flat-square" alt="Location" />
 </p>
 
 ---
 
-### About me
+### Recruiter & Hiring Manager Snapshot
 
-Networking and cybersecurity student building production-style Cisco topologies and **automated pre-action security checks**. Every lab and tool is documented and verified the way it would be handed over on a real network/security team: topology, VLSM addressing, configs, before/after hardening audits, unit tests, and GitHub Actions security gates.
+**Bachelor's student in Computer Networks & Security (Bac+3)** at **EURELEC Casablanca**, **DTS Digital Infrastructure (Systems & Networks, Honors / *Mention Bien*)** graduate, and **Systems & Networks Intern at Soon Tech**. I build segmented Cisco networks, virtualized SOC labs (FortiGate, Wazuh SIEM, ELK, TheHive), and **zero-dependency security auditors verified automatically in CI**.
 
-- Working toward **Cisco CCNA 200-301**
-- Focused on **network security & NetDevOps**: Cisco IOS hardening, switch security, ACL verification, PCAP triage, and CI-enforced pre-flight checks
-- Interested in both **defensive (SOC / blue team / SecOps)** and **offensive (pentest / red team)** paths
+| Dimension | Verified Track Record |
+| :--- | :--- |
+| **Hands-On Experience** | **Soon Tech** (Systems & Networks Intern — client networks, server admin, Odoo runbooks) · **ARES MAROC** (6-tool virtualized SOC lab: FortiGate VM, Wazuh SIEM, ELK, Zabbix, Grafana, TheHive, Python Telegram alert bot + physical Cisco Catalyst 3750 & FortiGate 200D) |
+| **Engineering Proof** | **3 documented Cisco labs** (OSPF + MD5, VLAN/DHCP, L2 Switch Hardening audited **0/100 F → 100/100 A**) · **9 zero-dependency Python / PowerShell / Node.js security tools** · Live GitHub Actions CI (`unittest`, Bandit SAST, Gitleaks) |
+| **Current Capstone** | **Autonomous AI-Driven SOC Agent** (EURELEC Bac+3) — Wazuh alert correlation, context enrichment, and human-in-the-loop containment playbooks |
+| **Target Roles** | Junior Network & Security Engineer · SOC Analyst L1 · Systems & Networks Administrator · DevSecOps / NetDevOps Intern or Junior |
 
-### Featured work
+---
+
+### Featured Projects & Live Verification
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/01-two-site-ospf">
-        <img src="assets/lab01-card.png" alt="Two-site OSPF topology" width="100%" />
+      <a href="https://kazakio.github.io">
+        <img src="assets/portfolio-card.svg" alt="Live Interactive Portfolio" width="100%" />
       </a>
       <br/>
-      <b><a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/01-two-site-ospf">Two-site OSPF + router hardening</a></b>
+      <b><a href="https://kazakio.github.io">Interactive SOC &amp; Networking Portfolio (EN / FR)</a></b>
       <br/>
-      <sub>VLSM addressing, OSPF area 0 with MD5 auth, SSHv2, management ACL, login protection. Verified with captured <code>show</code> output and automated audit (<b>0/100 F &rarr; 100/100 A</b>).</sub>
+      <sub>Live React/TypeScript portfolio featuring an interactive <b>FortiGate + Catalyst 3750 + Wazuh SIEM</b> attack simulator (Nmap &amp; Hydra drills), <code>Ctrl+K</code> engineer CLI, and 1-click ATS Resume.</sub>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/02-vlan-router-on-a-stick">
-        <img src="assets/lab02-card.png" alt="VLAN router-on-a-stick topology" width="100%" />
+      <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/03-switch-layer2-hardening">
+        <img src="assets/lab03-card.svg" alt="Lab 03 Switch Layer 2 Hardening" width="100%" />
       </a>
       <br/>
-      <b><a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/02-vlan-router-on-a-stick">VLANs + router-on-a-stick + DHCP</a></b>
+      <b><a href="https://github.com/Kazakio/network-security-labs">Cisco Network Security Labs (Labs 01–03)</a></b>
       <br/>
-      <sub>VLAN segmentation, 802.1Q trunking, inter-VLAN routing on one router, DHCP pool per VLAN.</sub>
+      <sub>Handover-grade labs: <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/01-two-site-ospf">OSPF + MD5 Hardening</a>, <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/02-vlan-router-on-a-stick">VLANs + DHCP</a>, and <a href="https://github.com/Kazakio/network-security-labs/tree/main/labs/03-switch-layer2-hardening">L2 Switch Security</a> (Port Security, DHCP Snooping, DAI, BPDU Guard — <b>100/100 A in CI</b>).</sub>
     </td>
   </tr>
   <tr>
@@ -54,7 +62,7 @@ Networking and cybersecurity student building production-style Cisco topologies 
       <br/>
       <b><a href="https://github.com/Kazakio/network-security-labs/tree/main/tools">Pre-Action Cisco &amp; Network Security Toolkit</a></b>
       <br/>
-      <sub>Zero-dep Python auditors: <code>cisco_audit.py</code> (CIS/CCNA + SARIF), <code>acl_lint.py</code> (shadow/mask lint), <code>pcap_triage.py</code> (<code>tshark</code>), and <code>net_preflight.py</code> (scope/SSH/TLS). CI-enforced.</sub>
+      <sub>Zero-dep Python CLI auditors: <code>cisco_audit.py</code> (CIS/CCNA + SARIF), <code>acl_lint.py</code> (shadow/wildcard lint), <code>pcap_triage.py</code> (<code>tshark</code>), <code>net_preflight.py</code> (scope/SSH/TLS), and <code>vlsm.py</code>.</sub>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Kazakio/security-preflight-kit">
@@ -68,55 +76,55 @@ Networking and cybersecurity student building production-style Cisco topologies 
   </tr>
 </table>
 
-<p align="center">
-  <a href="https://github.com/Kazakio/network-security-labs"><b>Browse network-security-labs &rarr;</b></a>
-  &nbsp;&middot;&nbsp;
-  <a href="https://github.com/Kazakio/security-preflight-kit"><b>Browse security-preflight-kit &rarr;</b></a>
-</p>
+---
 
-### Tech stack
+### Technical Stack
 
-**Networking & Verification**
+**Networking & Perimeter**
 <br/>
-<img src="https://img.shields.io/badge/Cisco%20IOS-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco IOS" />
+<img src="https://img.shields.io/badge/Cisco%20IOS%20%2F%20Catalyst-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco IOS" />
+<img src="https://img.shields.io/badge/FortiGate%20VM%20%2F%20200D-EE3124?style=for-the-badge&logo=fortinet&logoColor=white" alt="FortiGate" />
+<img src="https://img.shields.io/badge/OSPF%20%2F%20VLANs%20%2F%20STP-0B1F3A?style=for-the-badge" alt="OSPF VLANs STP" />
+<img src="https://img.shields.io/badge/GNS3%20%2F%20PNETLab%20%2F%20EVE--NG-0E3B5C?style=for-the-badge" alt="GNS3 PNETLab EVE-NG" />
 <img src="https://img.shields.io/badge/Packet%20Tracer-049FD9?style=for-the-badge&logo=cisco&logoColor=white" alt="Packet Tracer" />
-<img src="https://img.shields.io/badge/OSPF-0B1F3A?style=for-the-badge" alt="OSPF" />
-<img src="https://img.shields.io/badge/VLANs%20%2F%20802.1Q-0B1F3A?style=for-the-badge" alt="VLANs" />
-<img src="https://img.shields.io/badge/Subnetting%20%2F%20VLSM-0B1F3A?style=for-the-badge" alt="Subnetting" />
-<img src="https://img.shields.io/badge/CIS%20Config%20Auditing-0E3B5C?style=for-the-badge" alt="CIS Config Auditing" />
 
-**Security & Blue/Red Tooling**
+**SOC, Blue Team & Auditing**
 <br/>
-<img src="https://img.shields.io/badge/Wireshark%20%2F%20tshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark and tshark" />
-<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
-<img src="https://img.shields.io/badge/Nmap-4682B4?style=for-the-badge" alt="Nmap" />
-<img src="https://img.shields.io/badge/Hardening%20%2F%20ACLs-8B0000?style=for-the-badge" alt="Hardening and ACLs" />
-<img src="https://img.shields.io/badge/DevSecOps%20%2F%20Gitleaks-1F2937?style=for-the-badge" alt="DevSecOps" />
+<img src="https://img.shields.io/badge/Wazuh%20SIEM-00A9E0?style=for-the-badge" alt="Wazuh SIEM" />
+<img src="https://img.shields.io/badge/ELK%20Stack-005571?style=for-the-badge&logo=elastic&logoColor=white" alt="ELK Stack" />
+<img src="https://img.shields.io/badge/Zabbix%20%2B%20Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" alt="Zabbix Grafana" />
+<img src="https://img.shields.io/badge/TheHive-1F2937?style=for-the-badge" alt="TheHive" />
+<img src="https://img.shields.io/badge/Wireshark%20%2F%20tshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />
+<img src="https://img.shields.io/badge/Kali%20Linux%20%2F%20Nmap-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />
 
-**Systems, Automation & CI**
+**Systems, Virtualization & Automation**
 <br/>
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white" alt="PowerShell" />
-<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-<img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-<img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows" />
-<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+<img src="https://img.shields.io/badge/Node.js%20%2F%20TypeScript-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/GitHub%20Actions%20%2F%20Gitleaks-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+<img src="https://img.shields.io/badge/Windows%20Server%20%2F%20AD%20%2F%20GPO-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows Server" />
+<img src="https://img.shields.io/badge/Linux%20%2F%20VMware%20ESXi%20%2F%20Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Linux VMware Docker" />
 
-### Certification roadmap
+---
 
-| Status | Certification |
-|:------:|---------------|
-| In progress | Cisco CCNA 200-301 |
-| Planned | CompTIA Security+ |
-| Planned | eJPT / CompTIA PenTest+ |
+### Certifications & Credentials
 
-### Currently building & learning
-
-Switch security (port security, DHCP snooping, DAI, BPDU guard) &middot; NetDevOps pre-change verification (`Batfish`, `ciscoconfparse2`, `pyATS`) &middot; Extended ACLs &middot; NAT/PAT &middot; Wireshark / `tshark` traffic analysis
+| Status | Credential | Issuer | Date |
+|:------:|------------|--------|------|
+| **Earned** | Computer Networks and Network Security | IBM (Coursera) | Oct 2026 |
+| **Earned** | AI Fundamentals | Google (Coursera) | Oct 2026 |
+| **Earned** | Technical Support Fundamentals | Google (Coursera) | Sep 2026 |
+| **In Progress** | Cisco CCST Networking → Cisco CCNA 200-301 | Cisco | 2026–2027 |
 
 ---
 
 <p align="center">
-  <sub>Open to internships and junior roles in networking, network security, and SecOps.</sub>
+  <b>Let's connect:</b>&nbsp;
+  <a href="https://kazakio.github.io">Portfolio</a> &middot;
+  <a href="https://kazakio.github.io/CV-Kacem-Zaki-EN-ATS.pdf">ATS Resume PDF</a> &middot;
+  <a href="https://www.linkedin.com/in/kacem-zaki/">LinkedIn</a> &middot;
+  <a href="mailto:kacemzaaki@gmail.com">kacemzaaki@gmail.com</a>
+  <br/>
+  <sub>Open to internships and junior roles in Networking, Systems Administration, Network Security, and SOC Operations (Casablanca / Remote / International).</sub>
 </p>
