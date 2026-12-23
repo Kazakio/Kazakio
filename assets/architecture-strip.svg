@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="4-Stage Check-Before-You-Act Engineering Pipeline">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050D1A"/>
+      <stop offset="1" stop-color="#0A1D36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22B8EE"/>
+      <stop offset="1" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="168" rx="14" fill="url(#bg)" stroke="#1B4366" stroke-width="1.3"/>
+  <text x="28" y="32" font-family="Consolas, Menlo, Monaco, monospace" font-size="12" font-weight="700" fill="#7DD3FC" letter-spacing="1.2">THE "CHECK BEFORE YOU ACT" ENGINEERING WORKFLOW</text>
+
+  <!-- Connector Arrows -->
+  <g stroke="url(#accent)" stroke-width="2" fill="none" stroke-linecap="round">
+    <line x1="296" y1="98" x2="322" y2="98"/>
+    <path d="M316 93 L323 98 L316 103"/>
+    <line x1="590" y1="98" x2="616" y2="98"/>
+    <path d="M610 93 L617 98 L610 103"/>
+    <line x1="884" y1="98" x2="910" y2="98"/>
+    <path d="M904 93 L911 98 L904 103"/>
+  </g>
+
+  <!-- Stage 1 -->
+  <g transform="translate(28, 48)">
+    <rect x="0" y="0" width="268" height="100" rx="10" fill="#08162A" stroke="#22B8EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="16" y="25" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#22B8EE">01 · TROUBLESHOOT</text>
+    <text x="16" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Isolate Fault by OSI Layer</text>
+    <text x="16" y="70" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">net_diag.py · dns_probe.py</text>
+    <text x="16" y="87" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">win-quick-triage.ps1</text>
+  </g>
+
+  <!-- Stage 2 -->
+  <g transform="translate(322, 48)">
+    <rect x="0" y="0" width="268" height="100" rx="10" fill="#08162A" stroke="#22B8EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="16" y="25" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#22B8EE">02 · VALIDATE PLAN</text>
+    <text x="16" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Zero Subnet / GW Conflicts</text>
+    <text x="16" y="70" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">vlsm.py · cidr_check.py</text>
+    <text x="16" y="87" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">overlap + free-block checks</text>
+  </g>
+
+  <!-- Stage 3 -->
+  <g transform="translate(616, 48)">
+    <rect x="0" y="0" width="268" height="100" rx="10" fill="#08162A" stroke="#22B8EE" stroke-opacity="0.55" stroke-width="1.3"/>
+    <text x="16" y="25" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#22B8EE">03 · AUDIT &amp; HARDEN</text>
+    <text x="16" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">CIS Config, ACL &amp; PCAP</text>
+    <text x="16" y="70" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">cisco_audit.py · acl_lint.py</text>
+    <text x="16" y="87" font-family="Consolas, monospace" font-size="11.5" fill="#94A3B8">pcap_triage.py · net_preflight.py</text>
+  </g>
+
+  <!-- Stage 4 -->
+  <g transform="translate(910, 48)">
+    <rect x="0" y="0" width="262" height="100" rx="10" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.4"/>
+    <text x="16" y="25" font-family="Consolas, monospace" font-size="11.5" font-weight="700" fill="#34D399">04 · GATE &amp; SHIP</text>
+    <text x="16" y="47" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF">Block Secrets Before Push</text>
+    <text x="16" y="70" font-family="Consolas, monospace" font-size="11.5" fill="#A7F3D0">sentinel · pre-push-gate.ps1</text>
+    <text x="16" y="87" font-family="Consolas, monospace" font-size="11.5" fill="#A7F3D0">safety-guard · Bandit · Gitleaks</text>
+  </g>
+</svg>

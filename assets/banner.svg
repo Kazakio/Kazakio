@@ -1,54 +1,90 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Kazaki - Network Engineering and Cybersecurity Projects">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Kazaki - Network Engineering, Cybersecurity and Pre-Flight Automation">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07152B"/>
-      <stop offset="0.55" stop-color="#0B1F3A"/>
-      <stop offset="1" stop-color="#0E3B5C"/>
+      <stop offset="0" stop-color="#040B16"/>
+      <stop offset="0.52" stop-color="#091930"/>
+      <stop offset="1" stop-color="#0D3554"/>
     </linearGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1BA0D7" fill-opacity="0.18"/>
+    <radialGradient id="glowCyan" cx="78%" cy="46%" r="34%">
+      <stop offset="0" stop-color="#22B8EE" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#22B8EE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowGreen" cx="88%" cy="76%" r="22%">
+      <stop offset="0" stop-color="#34D399" stop-opacity="0.20"/>
+      <stop offset="1" stop-color="#34D399" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M 28 0 L 0 0 0 28" fill="none" stroke="#22B8EE" stroke-opacity="0.07" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1.1" fill="#22B8EE" fill-opacity="0.22"/>
     </pattern>
-    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#07152B" stop-opacity="1"/>
-      <stop offset="0.48" stop-color="#07152B" stop-opacity="0"/>
+    <linearGradient id="leftFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#040B16" stop-opacity="0.96"/>
+      <stop offset="0.54" stop-color="#040B16" stop-opacity="0.65"/>
+      <stop offset="0.72" stop-color="#040B16" stop-opacity="0"/>
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="260" rx="14" fill="url(#bg)"/>
-  <rect width="1200" height="260" rx="14" fill="url(#dots)"/>
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="url(#bg)" stroke="#1E4E75" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="url(#glowCyan)"/>
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="url(#glowGreen)"/>
 
-  <!-- network topology motif (right side) -->
-  <g stroke="#1BA0D7" stroke-opacity="0.55" stroke-width="1.6" fill="none">
-    <path d="M760 70 L900 70 L1040 110 L1120 60"/>
-    <path d="M760 70 L820 160 L960 190 L1040 110"/>
-    <path d="M900 70 L960 190"/>
-    <path d="M820 160 L720 210"/>
-    <path d="M1040 110 L1110 190 L960 190"/>
-    <path d="M900 70 L880 20" stroke-dasharray="4 5"/>
-  </g>
-  <g fill="#0B1F3A" stroke="#1BA0D7" stroke-width="2">
-    <circle cx="760" cy="70" r="9"/>
-    <circle cx="900" cy="70" r="11"/>
-    <circle cx="1040" cy="110" r="11"/>
-    <circle cx="1120" cy="60" r="7"/>
-    <circle cx="820" cy="160" r="8"/>
-    <circle cx="960" cy="190" r="10"/>
-    <circle cx="1110" cy="190" r="7"/>
-    <circle cx="720" cy="210" r="6"/>
-  </g>
-  <g fill="#1BA0D7">
-    <circle cx="900" cy="70" r="4"/>
-    <circle cx="1040" cy="110" r="4"/>
-    <circle cx="960" cy="190" r="4"/>
+  <!-- Right-Side NOC Topology Diagram -->
+  <g fill="none" stroke-linecap="round">
+    <path d="M750 86 L892 86 L1020 128 L1120 82" stroke="#22B8EE" stroke-opacity="0.65" stroke-width="2"/>
+    <path d="M892 86 L948 198 L1086 198" stroke="#34D399" stroke-opacity="0.7" stroke-width="2"/>
+    <path d="M750 86 L806 184 L948 198" stroke="#22B8EE" stroke-opacity="0.45" stroke-width="1.6"/>
+    <path d="M1020 128 L948 198" stroke="#22B8EE" stroke-opacity="0.55" stroke-width="1.6" stroke-dasharray="5 5"/>
+    <path d="M1020 128 L1086 198" stroke="#34D399" stroke-opacity="0.55" stroke-width="1.6"/>
   </g>
 
-  <rect width="1200" height="260" rx="14" fill="url(#fade)"/>
+  <!-- Topology Nodes -->
+  <g stroke-width="2">
+    <circle cx="750" cy="86" r="10" fill="#07152B" stroke="#22B8EE"/>
+    <circle cx="892" cy="86" r="14" fill="#07152B" stroke="#22B8EE"/>
+    <circle cx="892" cy="86" r="5" fill="#22B8EE"/>
 
-  <!-- text -->
-  <text x="64" y="108" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="56" font-weight="700" fill="#FFFFFF" letter-spacing="1">Kazaki</text>
-  <text x="66" y="148" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" fill="#9FD8F2">Network Engineering  ·  Cybersecurity  ·  Security Automation</text>
-  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="14.5" fill="#5FB8DE">
-    <text x="66" y="192">$ python tools/cisco_audit.py SW-ACCESS.txt --overlay hardening.txt</text>
-    <text x="66" y="216" fill="#4ADE80">  PASS  Score: 100/100 (Grade A)  |  19/19 CIS &amp; L2 controls verified</text>
+    <circle cx="1020" cy="128" r="14" fill="#07152B" stroke="#22B8EE"/>
+    <circle cx="1020" cy="128" r="5" fill="#22B8EE"/>
+
+    <circle cx="1120" cy="82" r="9" fill="#07152B" stroke="#7DD3FC"/>
+    <circle cx="806" cy="184" r="9" fill="#07152B" stroke="#7DD3FC"/>
+
+    <!-- Verified Shield Node -->
+    <circle cx="948" cy="198" r="14" fill="#06221C" stroke="#34D399"/>
+    <path d="M942 198 L946 202 L955 193" fill="none" stroke="#34D399" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="1086" cy="198" r="11" fill="#06221C" stroke="#34D399"/>
+    <circle cx="1086" cy="198" r="4" fill="#34D399"/>
+  </g>
+
+  <!-- Node Telemetry Labels -->
+  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="11.5">
+    <text x="860" y="62" fill="#7DD3FC">OSPF AREA 0</text>
+    <text x="992" y="104" fill="#7DD3FC">802.1Q TRUNK</text>
+    <text x="904" y="232" fill="#34D399">CIS AUDIT 100/100</text>
+    <text x="1062" y="232" fill="#34D399">CI PASS</text>
+  </g>
+
+  <!-- Left Readability Gradient -->
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="url(#leftFade)"/>
+
+  <!-- Top Status Pill -->
+  <g transform="translate(56, 34)">
+    <rect x="0" y="0" width="276" height="26" rx="13" fill="#07211B" stroke="#34D399" stroke-opacity="0.55" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4" fill="#34D399"/>
+    <text x="28" y="17" font-family="Consolas, Menlo, Monaco, monospace" font-size="11.5" font-weight="700" fill="#6EE7B7">PRE-FLIGHT GATES: ACTIVE &amp; GREEN</text>
+  </g>
+
+  <!-- Brand Title -->
+  <text x="56" y="122" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="58" font-weight="800" fill="#FFFFFF" letter-spacing="1.2">Kazaki</text>
+  <text x="58" y="158" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="500" fill="#BAE6FD">Network Engineering  ·  Cybersecurity  ·  Pre-Action Security Automation</text>
+
+  <!-- Live CLI Preview Bar -->
+  <g transform="translate(56, 182)">
+    <rect x="0" y="0" width="612" height="64" rx="10" fill="#050E1D" stroke="#1E4E75" stroke-width="1.2"/>
+    <text x="16" y="25" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#7DD3FC">$ python tools/cisco_audit.py SW-ACCESS.txt --overlay hardening.txt</text>
+    <text x="16" y="48" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#34D399">  [PASS] 100/100 Grade A  ·  17 Python tests + 7 Node tests  ·  0 secrets</text>
   </g>
 </svg>

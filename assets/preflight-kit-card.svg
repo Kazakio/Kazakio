@@ -1,51 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420" role="img" aria-label="security-preflight-kit - Pre-Push, IDPI, Host & Shell Security Gates">
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="security-preflight-kit - Pre-Push, IDPI, Windows Triage and AI Shell Guard">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#07152B"/>
-      <stop offset="0.55" stop-color="#0B1F3A"/>
-      <stop offset="1" stop-color="#0E3B5C"/>
+      <stop offset="0" stop-color="#050D1A"/>
+      <stop offset="0.55" stop-color="#0A1B33"/>
+      <stop offset="1" stop-color="#0C3144"/>
     </linearGradient>
     <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#1BA0D7" fill-opacity="0.16"/>
+      <circle cx="2" cy="2" r="1" fill="#34D399" fill-opacity="0.14"/>
     </pattern>
   </defs>
 
-  <rect width="800" height="420" rx="14" fill="url(#bg)"/>
-  <rect width="800" height="420" rx="14" fill="url(#dots)"/>
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#bg)" stroke="#1E5D55" stroke-width="1.4"/>
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#dots)"/>
 
-  <text x="36" y="54" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="25" font-weight="700" fill="#FFFFFF">security-preflight-kit</text>
-  <text x="36" y="80" font-family="Consolas, Menlo, Monaco, monospace" font-size="13" fill="#9FD8F2">Zero-dependency DevSecOps &amp; AI security gates before push / scan / run</text>
+  <text x="34" y="50" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">security-preflight-kit</text>
+  <text x="34" y="75" font-family="Consolas, Menlo, Monaco, monospace" font-size="12.5" fill="#6EE7B7">Zero-dep Node.js + PowerShell gates · 7 unit tests · pwsh &amp; Gitleaks CI</text>
 
-  <rect x="36" y="104" width="728" height="206" rx="10" fill="#061020" stroke="#1BA0D7" stroke-opacity="0.45" stroke-width="1.5"/>
-  <circle cx="58" cy="124" r="5" fill="#E05D44"/>
-  <circle cx="76" cy="124" r="5" fill="#DFB317"/>
-  <circle cx="94" cy="124" r="5" fill="#3FB950"/>
-  <text x="116" y="128" font-family="Consolas, Menlo, Monaco, monospace" font-size="12" fill="#5FB8DE">pre-push-gate.ps1  ·  sentinel  ·  win-net-audit.ps1  ·  safety-guard</text>
-  <line x1="36" y1="142" x2="764" y2="142" stroke="#1BA0D7" stroke-opacity="0.25"/>
+  <!-- Terminal preview -->
+  <rect x="34" y="96" width="732" height="176" rx="10" fill="#040B16" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.4"/>
+  <circle cx="56" cy="116" r="5" fill="#F87171"/>
+  <circle cx="74" cy="116" r="5" fill="#FBBF24"/>
+  <circle cx="92" cy="116" r="5" fill="#34D399"/>
+  <text x="114" y="120" font-family="Consolas, monospace" font-size="11.5" fill="#6EE7B7">Kazakio/security-preflight-kit</text>
+  <line x1="34" y1="134" x2="766" y2="134" stroke="#1E5D55" stroke-opacity="0.7"/>
 
-  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="13.5">
-    <text x="54" y="170" fill="#9FD8F2">PS&gt; .\scripts\pre-push-gate.ps1 -RepoPath ..\network-security-labs -Push</text>
-    <text x="54" y="196" fill="#4ADE80">  [PASS] 1/5 Sensitive files (.env / .pem / .key / .pcap) clean</text>
-    <text x="54" y="220" fill="#4ADE80">  [PASS] 2/5 Skill &amp; Repo Sentinel: CRITICAL=0 HIGH=0 MEDIUM=0</text>
-    <text x="54" y="244" fill="#4ADE80">  [PASS] 3/5 Unit tests + Gitleaks secret check green</text>
-    <text x="54" y="276" fill="#5FB8DE">  [SHIP] All security gates passed -&gt; pushing verified commit to GitHub</text>
+  <g font-family="Consolas, monospace" font-size="12.8">
+    <text x="50" y="160" fill="#BAE6FD">PS&gt; .\scripts\pre-push-gate.ps1 -RepoPath ..\network-security-labs -Push</text>
+    <text x="50" y="183" fill="#34D399">  [PASS] Sensitive file guard (.env / .pem / .key / .pcap) clean</text>
+    <text x="50" y="206" fill="#34D399">  [PASS] Sentinel IDPI + redacted secrets: CRITICAL=0 HIGH=0</text>
+    <text x="50" y="229" fill="#34D399">  [PASS] Unit tests + Gitleaks verified -&gt; pushing commit to GitHub</text>
+    <text x="50" y="255" fill="#7DD3FC">PS&gt; .\scripts\win-quick-triage.ps1 -Sanitize  # 3s Windows triage</text>
   </g>
 
-  <g font-family="Consolas, Menlo, Monaco, monospace" font-size="13" font-weight="700">
-    <rect x="36" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
-    <text x="52" y="354" fill="#FFFFFF">sentinel</text>
-    <text x="52" y="372" font-size="11" font-weight="400" fill="#9FD8F2">IDPI &amp; secret scan</text>
+  <!-- 5 Component Pills -->
+  <g font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <rect x="34" y="290" width="234" height="52" rx="8" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="48" y="312" fill="#FFFFFF">sentinel (Node.js)</text>
+    <text x="48" y="330" font-size="10.5" font-weight="400" fill="#6EE7B7">IDPI · secrets · .gitignore</text>
 
-    <rect x="222" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
-    <text x="238" y="354" fill="#FFFFFF">pre-push-gate</text>
-    <text x="238" y="372" font-size="11" font-weight="400" fill="#9FD8F2">Safe GitHub sync</text>
+    <rect x="283" y="290" width="234" height="52" rx="8" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="297" y="312" fill="#FFFFFF">pre-push-gate.ps1</text>
+    <text x="297" y="330" font-size="10.5" font-weight="400" fill="#6EE7B7">Automated GitHub push gate</text>
 
-    <rect x="408" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
-    <text x="424" y="354" fill="#FFFFFF">win-net-audit</text>
-    <text x="424" y="372" font-size="11" font-weight="400" fill="#9FD8F2">Host &amp; FW posture</text>
+    <rect x="532" y="290" width="234" height="52" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="546" y="312" fill="#FFFFFF">safety-guard.cjs</text>
+    <text x="546" y="330" font-size="10.5" font-weight="400" fill="#7DD3FC">AI PreToolUse shell guard</text>
 
-    <rect x="594" y="330" width="170" height="54" rx="8" fill="#0B1F3A" stroke="#1BA0D7" stroke-width="1.3"/>
-    <text x="610" y="354" fill="#FFFFFF">safety-guard</text>
-    <text x="610" y="372" font-size="11" font-weight="400" fill="#9FD8F2">AI shell firewall</text>
+    <rect x="34" y="356" width="358" height="52" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="48" y="378" fill="#FFFFFF">win-net-audit.ps1</text>
+    <text x="48" y="396" font-size="10.5" font-weight="400" fill="#7DD3FC">Read-only Windows Firewall, ports, SMBv1 &amp; RDP check</text>
+
+    <rect x="408" y="356" width="358" height="52" rx="8" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="422" y="378" fill="#FFFFFF">win-quick-triage.ps1</text>
+    <text x="422" y="396" font-size="10.5" font-weight="400" fill="#6EE7B7">Read-only NIC/APIPA, proxy hijack, hosts &amp; Event Log triage</text>
   </g>
 </svg>
