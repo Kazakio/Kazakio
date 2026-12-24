@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="soc-shield-triage - Log-Injection-Hardened SOC Kill-Chain Correlator">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040B16"/>
+      <stop offset="0.55" stop-color="#0A1B33"/>
+      <stop offset="1" stop-color="#0C3542"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#34D399" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#bg)" stroke="#34D399" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#dots)"/>
+
+  <rect x="596" y="24" width="170" height="24" rx="12" fill="#2A0F16" stroke="#F87171" stroke-opacity="0.75"/>
+  <text x="681" y="40" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#FCA5A5">OWASP AGENTIC ASI01</text>
+
+  <text x="34" y="50" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">soc-shield-triage</text>
+  <text x="34" y="75" font-family="Consolas, Menlo, Monaco, monospace" font-size="12.5" fill="#6EE7B7">Log-Injection Firewall · MITRE ATT&amp;CK Kill-Chain · Protected-Asset Guard</text>
+
+  <!-- Terminal preview -->
+  <rect x="34" y="96" width="732" height="176" rx="10" fill="#040B16" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.4"/>
+  <circle cx="56" cy="116" r="5" fill="#F87171"/>
+  <circle cx="74" cy="116" r="5" fill="#FBBF24"/>
+  <circle cx="92" cy="116" r="5" fill="#34D399"/>
+  <text x="114" y="120" font-family="Consolas, monospace" font-size="11.5" fill="#6EE7B7">Kazakio/soc-shield-triage</text>
+  <line x1="34" y1="134" x2="766" y2="134" stroke="#1E5D55" stroke-opacity="0.7"/>
+
+  <g font-family="Consolas, monospace" font-size="12.6">
+    <text x="50" y="160" fill="#BAE6FD">$ python cli.py samples/soc_attack_chain.jsonl</text>
+    <text x="50" y="182" fill="#F87171">  [CRITICAL] INC-2026-002 | Risk 100/100 | 10.10.30.45 (VLAN-30-TEST)</text>
+    <text x="50" y="205" fill="#FBBF24">  [ASI01] Neutralized 5 adversarial log/prompt injection attempt(s)!</text>
+    <text x="50" y="229" fill="#34D399">  MITRE : T1046 · T1110.001 · T1048.003 (DNS Exfil) · T1562</text>
+    <text x="50" y="254" fill="#7DD3FC">  [GUARD] Gateway 10.10.0.1 protected from automated block (ASI02)</text>
+  </g>
+
+  <!-- 4 Feature Pills -->
+  <g font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <rect x="34" y="294" width="358" height="52" rx="8" fill="#2A0F16" stroke="#F87171" stroke-opacity="0.65" stroke-width="1.2"/>
+    <text x="48" y="316" fill="#FFFFFF">Adversarial Log Firewall</text>
+    <text x="48" y="334" font-size="10.5" font-weight="400" fill="#FCA5A5">Strips prompt hijack, ANSI, CRLF &amp; hidden Unicode</text>
+
+    <rect x="408" y="294" width="358" height="52" rx="8" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="422" y="316" fill="#FFFFFF">Kill-Chain Correlator</text>
+    <text x="422" y="334" font-size="10.5" font-weight="400" fill="#6EE7B7">Compresses alerts by IP/VLAN + MITRE ATT&amp;CK</text>
+
+    <rect x="34" y="358" width="358" height="50" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="48" y="380" fill="#FFFFFF">Blast-Radius Allowlist Guard</text>
+    <text x="48" y="397" font-size="10.5" font-weight="400" fill="#7DD3FC">Never blocks gateways, SIEM, or core infra</text>
+
+    <rect x="408" y="358" width="358" height="50" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="422" y="380" fill="#FFFFFF">FortiGate / Cisco / nftables</text>
+    <text x="422" y="397" font-size="10.5" font-weight="400" fill="#7DD3FC">Human-approved playbooks + safe LLM JSON</text>
+  </g>
+</svg>

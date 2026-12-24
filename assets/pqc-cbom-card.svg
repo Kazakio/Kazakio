@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430" role="img" aria-label="pqc-cbom-netaudit - Post-Quantum Cryptography Network Readiness and CycloneDX 1.6 CBOM">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#040B16"/>
+      <stop offset="0.55" stop-color="#0A1B36"/>
+      <stop offset="1" stop-color="#143760"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#22B8EE" fill-opacity="0.16"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#bg)" stroke="#22B8EE" stroke-opacity="0.6" stroke-width="1.4"/>
+  <rect x="1" y="1" width="798" height="428" rx="14" fill="url(#dots)"/>
+
+  <rect x="612" y="24" width="154" height="24" rx="12" fill="#07211B" stroke="#34D399" stroke-opacity="0.7"/>
+  <text x="689" y="40" text-anchor="middle" font-family="Consolas, monospace" font-size="10.5" font-weight="700" fill="#6EE7B7">2026 FRONTIER · PQC</text>
+
+  <text x="34" y="50" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">pqc-cbom-netaudit</text>
+  <text x="34" y="75" font-family="Consolas, Menlo, Monaco, monospace" font-size="12.5" fill="#7DD3FC">NIST FIPS 203 ML-KEM · Raw RFC 4253 SSH KEX · CycloneDX 1.6 CBOM</text>
+
+  <!-- Terminal preview -->
+  <rect x="34" y="96" width="732" height="176" rx="10" fill="#040B16" stroke="#22B8EE" stroke-opacity="0.45" stroke-width="1.4"/>
+  <circle cx="56" cy="116" r="5" fill="#F87171"/>
+  <circle cx="74" cy="116" r="5" fill="#FBBF24"/>
+  <circle cx="92" cy="116" r="5" fill="#34D399"/>
+  <text x="114" y="120" font-family="Consolas, monospace" font-size="11.5" fill="#7DD3FC">Kazakio/pqc-cbom-netaudit</text>
+  <line x1="34" y1="134" x2="766" y2="134" stroke="#1E4E75" stroke-opacity="0.7"/>
+
+  <g font-family="Consolas, monospace" font-size="12.6">
+    <text x="50" y="160" fill="#BAE6FD">$ python cli.py ssh 10.10.0.1 --cbom out/cbom.json</text>
+    <text x="50" y="182" fill="#34D399">  PQC Hybrid  : YES (mlkem768x25519-sha256)  |  Score: 100/100 (A)</text>
+    <text x="50" y="210" fill="#BAE6FD">$ python cli.py cisco samples/legacy-vpn.ios --cbom cbom.json</text>
+    <text x="50" y="232" fill="#F87171">  [CRITICAL] IKEv1 · DES/3DES · DH-Group-2 · RSA-1024 (Grade F)</text>
+    <text x="50" y="256" fill="#7DD3FC">  Exported CycloneDX 1.6 CBOM JSON (cryptographic-asset inventory)</text>
+  </g>
+
+  <!-- 4 Feature Pills -->
+  <g font-family="Consolas, monospace" font-size="12.5" font-weight="700">
+    <rect x="34" y="294" width="358" height="52" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="48" y="316" fill="#FFFFFF">RFC 4253 Binary SSH KEXINIT</text>
+    <text x="48" y="334" font-size="10.5" font-weight="400" fill="#7DD3FC">Detects mlkem768x25519-sha256 &amp; sntrup761 on wire</text>
+
+    <rect x="408" y="294" width="358" height="52" rx="8" fill="#061D18" stroke="#34D399" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="422" y="316" fill="#FFFFFF">CycloneDX 1.6 CBOM Export</text>
+    <text x="422" y="334" font-size="10.5" font-weight="400" fill="#6EE7B7">Spec-aligned cryptographic-asset JSON inventory</text>
+
+    <rect x="34" y="358" width="358" height="50" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="48" y="380" fill="#FFFFFF">Cisco IOS / IPsec / IKEv2 Audit</text>
+    <text x="48" y="397" font-size="10.5" font-weight="400" fill="#7DD3FC">Flags IKEv1, 3DES, DH1/2/5 &amp; RFC 8784 PPK gaps</text>
+
+    <rect x="408" y="358" width="358" height="50" rx="8" fill="#091B33" stroke="#22B8EE" stroke-opacity="0.7" stroke-width="1.2"/>
+    <text x="422" y="380" fill="#FFFFFF">TLS 1.3 &amp; CNSA 2.0 256-bit Check</text>
+    <text x="422" y="397" font-size="10.5" font-weight="400" fill="#7DD3FC">Symmetric quantum margin + cert lifecycle watch</text>
+  </g>
+</svg>
